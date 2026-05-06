@@ -2,4 +2,4 @@
 	name = Younguck Ha
 	email = feliz2yh@gmail.com
 [credential]
-	helper = store
+	helper = osxkeychain
